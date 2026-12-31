@@ -19,3 +19,5 @@ Thumbs.db
 
 # Reportes de cobertura de tests
 coverage/
+backend/src/uploads/*
+!backend/src/uploads/.gitkeep
